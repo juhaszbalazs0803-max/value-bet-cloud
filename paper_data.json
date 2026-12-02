@@ -47742,22 +47742,6 @@
     }
   ],
   "papered": {
-    "chernomoreig|tundjayambol|ah:-16.5:home|20261018": 1792303165.714011,
-    "rinascitabasketrimini|basketmestre1958|ou:152.5:over|20261018": 1792318958.037369,
-    "kkboraczemun|kkslogakraljevo|ml:home|20261018": 1792318958.037369,
-    "kkboraczemun|kkslogakraljevo|ah:-2.5:home|20261018": 1792318958.037369,
-    "emlakkonutgelisimn|galatasarayn|ah:2.5:home|20261018": 1792319588.01397,
-    "nanjingmonkeykings|guangdongsoutherntigers|ou:181.5:over|20261018": 1792321027.990508,
-    "cdcolegiolosleonesdequilpue|sanjose|ah:-3.5:home|20261018": 1792333031.636838,
-    "tokyounited|yamagatawyverns|ah:-14.5:away|20261019": 1792333031.636838,
-    "nottinghamforest|arsenal|ml:away|20261018": 1792335149.673465,
-    "graz|oberwartgunners|ah:3.5:home|20261018": 1792336050.199937,
-    "aljahra|kazmasc|ou:2.5:over|20261019": 1792345705.787816,
-    "napoliwomen|virtuseireneragusan|ah:6.5:home|20261018": 1792346335.741744,
-    "etarvelikotarnovo|spartakvarna|ou:2.5:under|20261019": 1792347865.748547,
-    "municipalsantaana|pitbullssantabarbarafc|ou:2.5:under|20261018": 1792348045.783847,
-    "coclefc|herrerafc|ou:3.5:under|20261018": 1792353897.571696,
-    "tokyounited|yamagatawyverns|ah:-12.5:home|20261019": 1792355835.325392,
     "regatasdesannicolas|centenariodevenadotuerto|ml:home|20261020": 1792436364.247533,
     "regatasdesannicolas|centenariodevenadotuerto|ah:-2.5:home|20261020": 1792436364.247533,
     "framreykjavik|iaakranes|ml:home|20261019": 1792436454.023815,
@@ -47949,12 +47933,12 @@
     "bendigospiritn|geelongsupercatsn|ah:-5.5:home|20261102": 1793554675.642234,
     "mogidascruzes|clubnacional|ah:-8.5:away|20261101": 1793569887.080932
   },
-  "last_report_date": "2026-11-30",
+  "last_report_date": "2026-12-02",
   "next_id": 1576,
   "tg_offset": 363415793,
   "health": {
     "last_scan": {
-      "ts": 1796176991.07138,
+      "ts": 1796255480.853041,
       "ok": false,
       "vegas_events": 0,
       "ref_events": 0,
