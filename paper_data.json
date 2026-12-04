@@ -47924,7 +47924,7 @@
   "tg_offset": 363415793,
   "health": {
     "last_scan": {
-      "ts": 1796419287.230222,
+      "ts": 1796419934.711583,
       "ok": false,
       "vegas_events": 0,
       "ref_events": 0,
@@ -47943,7 +47943,7 @@
       ],
       "settle_err": null
     },
-    "last_alert_ts": 1796389122.0665293,
+    "last_alert_ts": 1796419485.5439258,
     "alert_active": true
   }
 }
