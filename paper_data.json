@@ -47742,22 +47742,6 @@
     }
   ],
   "papered": {
-    "rbleipzign|bayernmnchenn|ou:3.5:over|20261023": 1792746329.590111,
-    "zalgiris|asvellyonvilleurbanne|ah:-8.5:away|20261023": 1792746329.590111,
-    "zrinjski|radnikbijeljina|ou:3.5:under|20261023": 1792746509.575206,
-    "holonyermiyahufc|fctzeireytira|ou:2.5:under|20261023": 1792746509.575206,
-    "tripoliac|altadamonsour|ou:2.5:under|20261023": 1792746509.575206,
-    "bruneidpmmfc|johordarultakzim|ml:away|20261023": 1792746509.575206,
-    "bokelj|decictuzi|ou:2.5:under|20261023": 1792746509.575206,
-    "alittihadjeddahn|alulafc|ml:home|20261023": 1792746509.575206,
-    "holywelltown|penybont|ou:3.5:under|20261023": 1792746509.575206,
-    "miamiheat|detroitpistons|ou:237.5:under|20261024": 1792746599.591066,
-    "hapoelurbanikarmiel|hapoelnofhagalilfc|ou:2.5:over|20261023": 1792747679.572847,
-    "gfkdubocica|smederevo|ou:2.5:under|20261023": 1792747679.572847,
-    "bcolympiakospiraeus|fenerbahce|ml:home|20261023": 1792747679.572847,
-    "milwaukeebucks|chicagobulls|ou:237.5:over|20261023": 1792748849.578798,
-    "sptrepenne|trefiori|ou:2.5:over|20261023": 1792748939.588477,
-    "maccabikiryatgatashkelon|maccabiraanana|ah:2.5:away|20261023": 1792749029.528529,
     "indianapacers|dallasmavericks|ou:237.5:over|20261023": 1792766361.748318,
     "sacramentokings|portlandtrailblazers|ah:8.5:away|20261024": 1792766361.748318,
     "gallardon|burhaniyebelediyesporn|ah:2.5:away|20261023": 1792766361.748318,
@@ -47909,12 +47893,12 @@
     "bendigospiritn|geelongsupercatsn|ah:-5.5:home|20261102": 1793554675.642234,
     "mogidascruzes|clubnacional|ah:-8.5:away|20261101": 1793569887.080932
   },
-  "last_report_date": "2026-12-06",
+  "last_report_date": "2026-12-07",
   "next_id": 1576,
   "tg_offset": 363415793,
   "health": {
     "last_scan": {
-      "ts": 1796610872.164756,
+      "ts": 1796641080.644543,
       "ok": false,
       "vegas_events": 0,
       "ref_events": 0,
