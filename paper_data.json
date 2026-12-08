@@ -47742,24 +47742,6 @@
     }
   ],
   "papered": {
-    "indianapacers|dallasmavericks|ou:237.5:over|20261023": 1792766361.748318,
-    "sacramentokings|portlandtrailblazers|ah:8.5:away|20261024": 1792766361.748318,
-    "gallardon|burhaniyebelediyesporn|ah:2.5:away|20261023": 1792766361.748318,
-    "andratx|cdmigjorn|ml:home|20261024": 1792766451.703656,
-    "breidablikkopavogurn|fhhafnarfjordurn|ou:3.5:over|20261023": 1792766451.703656,
-    "kretingoskretinga|bczalgiriskaunasii|ou:181.5:under|20261024": 1792766631.802515,
-    "kortrijkspurs|limburgunited|ah:-4.5:away|20261023": 1792766811.788736,
-    "levalloisbasketball|orleansloiretbasket|ah:4.5:home|20261023": 1792767621.777154,
-    "fkimtnovibeograd|zeleznicarpancevo|ou:2.5:under|20261023": 1792768161.754536,
-    "bcolympiakospiraeus|fenerbahce|ou:169.5:under|20261023": 1792768628.567419,
-    "cfsantomera|sanjaviermarmenorcf|ou:2.5:over|20261024": 1792769193.815765,
-    "beijinginstituteoftechnologyfc|xiamenfeilu|ou:2.5:over|20261024": 1792781565.72083,
-    "semelbournephoenix|adelaide36ers|ah:-1.5:home|20261024": 1792781565.72083,
-    "nacionalnatacao|simecq|ml:home|20261023": 1792781565.72083,
-    "jlbourgbasket|gravelines|ah:-10.5:home|20261024": 1792781925.685248,
-    "chalon|strasbourg|ah:-8.5:away|20261024": 1792781925.685248,
-    "geelongsupercatsn|southsideflyersn|ml:home|20261024": 1792782846.867089,
-    "shanghaisharks|fujiansturgeons|ou:195.5:under|20261024": 1792783994.220603,
     "cagliari|bolognafc|ou:2.5:under|20261024": 1792822185.285026,
     "csmploiesti|csrapidbucuresti|ml:away|20261024": 1792822275.270671,
     "thunderbasketmatelica|romasanraffaelewomen|ah:-16.5:home|20261024": 1792836981.760124,
@@ -47898,7 +47880,7 @@
   "tg_offset": 363415793,
   "health": {
     "last_scan": {
-      "ts": 1796644230.832121,
+      "ts": 1796689211.670069,
       "ok": false,
       "vegas_events": 0,
       "ref_events": 0,
