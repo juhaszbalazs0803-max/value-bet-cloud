@@ -47742,23 +47742,6 @@
     }
   ],
   "papered": {
-    "abcastello|basquetsantantoni|ml:away|20261025": 1792924923.286035,
-    "basqueteclubdebarcelosn|gdessabarreiron|ml:home|20261025": 1792924923.286035,
-    "fcbarcelona|realmadrid|ml:home|20261025": 1792926850.154521,
-    "shenzhenleopards|beijingroyalfighters|ah:-4.5:home|20261025": 1792927719.570383,
-    "beijingducks|guangzhouloonglions|ou:182.5:under|20261025": 1792928079.578325,
-    "tureberg|trelleborgbasket|ah:-2.5:away|20261025": 1792928079.578325,
-    "gigantesdecarolina|explosivasdemoca|ou:140.5:under|20261025": 1792939653.283486,
-    "gdnazarenos|fcoliveiradohospital|ml:away|20261025": 1792939752.360553,
-    "olimpiamilano|virtus|ah:-3.5:away|20261025": 1792940389.692084,
-    "alarabiqat|alrayyan|ou:166.5:over|20261025": 1792940389.692084,
-    "ittihadkhemisset|mouloudiaoujda|ou:2.5:under|20261025": 1792941568.956042,
-    "mksdabrowagornicza|treflsopot|ah:-9.5:away|20261025": 1792952322.189607,
-    "kokimatsuda|beibitzhukayev|ml:away|20261026": 1792953402.206002,
-    "capitolmontevideo|clubatleticocader|ou:159.5:over|20261025": 1792953852.191741,
-    "kkhercegovac|kkboraczemun|ml:home|20261025": 1792954752.200883,
-    "michaelgeerts|nielsmcdonald|ml:home|20261026": 1792964121.448118,
-    "orientepetrolero|thestrongest|ml:home|20261025": 1792965429.524839,
     "ballymacashrangers|lisburndistilleryfc|ou:3.5:under|20261027": 1793109389.541019,
     "sestaoriver|rcdespanyol|ou:2.5:over|20261027": 1793109479.474842,
     "nakajimakazuki|maximuszavierwong|ml:home|20261028": 1793110152.316437,
@@ -47832,7 +47815,7 @@
   "tg_offset": 363415793,
   "health": {
     "last_scan": {
-      "ts": 1796812141.102298,
+      "ts": 1796862877.679708,
       "ok": false,
       "vegas_events": 0,
       "ref_events": 0,
