@@ -47742,7 +47742,6 @@
     }
   ],
   "papered": {
-    "kagoshimaunited|roassokumamoto|ml:home|20261031": 1793434829.511902,
     "realuniondetenerifesantacruz|lanzarote|ou:2.5:over|20261031": 1793435819.48795,
     "ryukyugoldenkingsokinawa|sanenneophoenix|ah:1.5:away|20261031": 1793435999.5121,
     "rfcunionlacalamine|royaleunionhutoise|ou:2.5:over|20261031": 1793436089.484592,
@@ -47784,7 +47783,7 @@
   "tg_offset": 363415793,
   "health": {
     "last_scan": {
-      "ts": 1797322570.506316,
+      "ts": 1797323200.450922,
       "ok": false,
       "vegas_events": 0,
       "ref_events": 0,
@@ -47803,7 +47802,7 @@
       ],
       "settle_err": null
     },
-    "last_alert_ts": 1797244243.3691008,
+    "last_alert_ts": 1797322751.115041,
     "alert_active": true
   }
 }
