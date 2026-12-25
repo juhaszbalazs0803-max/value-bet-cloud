@@ -47747,10 +47747,10 @@
   "tg_offset": 363415793,
   "health": {
     "last_scan": {
-      "ts": 1798220043.913986,
+      "ts": 1798220673.926275,
       "ok": false,
       "vegas_events": 0,
-      "ref_events": 901,
+      "ref_events": 904,
       "ref_name": "multi(pinnacle,smarkets)",
       "ref_down": {},
       "ref_gap": {},
